@@ -1,0 +1,12 @@
+[
+  {"FirstName":"Ava","LastName":"Johnson","HiringDate":"2018-03-12","Department":"Engineering","Job Title":"Software Engineer"},
+  {"FirstName":"Liam","LastName":"Smith","HiringDate":"2019-07-01","Department":"Product","Job Title":"Product Manager"},
+  {"FirstName":"Olivia","LastName":"Martinez","HiringDate":"2020-11-20","Department":"Design","Job Title":"UX Designer"},
+  {"FirstName":"Noah","LastName":"Brown","HiringDate":"2017-05-30","Department":"Engineering","Job Title":"Senior Developer"},
+  {"FirstName":"Emma","LastName":"Davis","HiringDate":"2021-02-14","Department":"HR","Job Title":"HR Specialist"},
+  {"FirstName":"William","LastName":"Garcia","HiringDate":"2016-09-05","Department":"Finance","Job Title":"Financial Analyst"},
+  {"FirstName":"Sophia","LastName":"Lopez","HiringDate":"2022-01-10","Department":"Marketing","Job Title":"Marketing Coordinator"},
+  {"FirstName":"James","LastName":"Wilson","HiringDate":"2015-12-01","Department":"Engineering","Job Title":"DevOps Engineer"},
+  {"FirstName":"Isabella","LastName":"Anderson","HiringDate":"2018-08-22","Department":"Customer Success","Job Title":"CS Manager"},
+  {"FirstName":"Benjamin","LastName":"Taylor","HiringDate":"2023-04-03","Department":"Sales","Job Title":"Sales Representative"}
+]

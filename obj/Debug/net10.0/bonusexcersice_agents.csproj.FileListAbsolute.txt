@@ -110,3 +110,4 @@
 /workspaces/bonusexcersice_agents/obj/Debug/net10.0/bonusexcersice_agents.pdb
 /workspaces/bonusexcersice_agents/obj/Debug/net10.0/bonusexcersice_agents.genruntimeconfig.cache
 /workspaces/bonusexcersice_agents/obj/Debug/net10.0/ref/bonusexcersice_agents.dll
+/workspaces/bonusexcersice_agents/obj/Debug/net10.0/compressed/mmy8l5gt0f-{0}-g5x44ms1f9-g5x44ms1f9.gz

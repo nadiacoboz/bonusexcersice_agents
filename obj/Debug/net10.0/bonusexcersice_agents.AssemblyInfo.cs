@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("bonusexcersice_agents")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+7cee4c2da5a197981d54bce4c069cc72357e8f6f")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+0949c7a29a4630dc76e669e30ea432246c6836c7")]
 [assembly: System.Reflection.AssemblyProductAttribute("bonusexcersice_agents")]
 [assembly: System.Reflection.AssemblyTitleAttribute("bonusexcersice_agents")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

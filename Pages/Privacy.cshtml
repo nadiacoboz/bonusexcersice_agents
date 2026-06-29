@@ -3,6 +3,58 @@
 @{
     ViewData["Title"] = "Privacy Policy";
 }
-<h1>@ViewData["Title"]</h1>
+<div class="container mt-4">
+    <div class="card p-4" style="background:rgba(255,255,255,0.85); border-radius:8px;">
+        <h2 class="mb-3">Employee Directory</h2>
+        <p class="text-muted">Sample employee data loaded from <code>/data/sampledata.json</code>.</p>
+        <div id="table-wrap" class="table-responsive">
+            <table id="employee-table" class="employee-table">
+                <thead>
+                    <tr>
+                        <th>First Name</th>
+                        <th>Last Name</th>
+                        <th>Hiring Date</th>
+                        <th>Department</th>
+                        <th>Job Title</th>
+                    </tr>
+                </thead>
+                <tbody>
+                </tbody>
+            </table>
+        </div>
+    </div>
+</div>
 
-<p>Use this page to detail your site's privacy policy.</p>
+<style>
+    .employee-table { width:100%; border-collapse:separate; border-spacing:0 8px; }
+    .employee-table thead th { text-align:left; padding:8px 12px; color:#333; }
+    .employee-table tbody tr { background:#fff; box-shadow:0 1px 2px rgba(0,0,0,0.04); }
+    .employee-table tbody td { padding:12px; }
+</style>
+
+<script>
+    async function loadEmployees(){
+        try{
+            const res = await fetch('/data/sampledata.json');
+            const data = await res.json();
+            const tbody = document.querySelector('#employee-table tbody');
+            tbody.innerHTML = '';
+            data.forEach(emp => {
+                const tr = document.createElement('tr');
+                tr.innerHTML = `
+                    <td>${emp.FirstName}</td>
+                    <td>${emp.LastName}</td>
+                    <td>${new Date(emp.HiringDate).toLocaleDateString()}</td>
+                    <td>${emp.Department}</td>
+                    <td>${emp["Job Title"]}</td>
+                `;
+                tbody.appendChild(tr);
+            });
+        }catch(e){
+            const wrap = document.getElementById('table-wrap');
+            wrap.innerHTML = '<div class="text-danger">Failed to load employee data.</div>';
+            console.error(e);
+        }
+    }
+    loadEmployees();
+</script>
